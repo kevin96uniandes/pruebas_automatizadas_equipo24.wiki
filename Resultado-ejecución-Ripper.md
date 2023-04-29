@@ -43,3 +43,7 @@ Una de las principales ventajas de usar un ripper es que puede automatizar gran 
 Realizando una revisión exhaustiva del código fuente de la aplicación “Ripuppet” vemos que el nivel de programación para crear un Ripper es de alto detalle, ya que este debe identificar los diferentes componentes DOM de mi aplicación a probar, cuales de estos componentes son realmente interactivos y cuales no, el no tener este nivel de detalle y precisión, puede hacer que el Ripper no realice las pruebas de la manera esperada o no identifique todos los nodos posibles en su totalidad, las configuraciones requeridas para hacer funcionar el Ripper como desarrolladores nos ha parecido bastante intuitivas, ya que consideramos que se requieren conocimientos básicos de desarrollo web como  identificar un componente Id por si id, tipo, clase etc.
 
 En resumen, nuestra experiencia usando un ripper para pruebas de reconocimiento automatizadas ha sido muy positiva. Nos ha ayudado a identificar rápidamente vulnerabilidades en los sitios web que he analizado y me ha ahorrado una cantidad significativa de tiempo. Sin embargo, es importante recordar que estas herramientas deben usarse como parte de un enfoque más amplio para la seguridad web.
+
+### Evidencia Ripper
+Por favor acceder al siguiente link
+[Evidencias Ripper](https://uniandes-my.sharepoint.com/:f:/g/personal/k_maldonadod_uniandes_edu_co/EtRKkhGtu0JIoZnKoj6uVScBt1Z9Q52ipRoxpMWN-uHfEA?e=s1GlnB)

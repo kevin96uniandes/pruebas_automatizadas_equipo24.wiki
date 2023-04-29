@@ -8,3 +8,8 @@ De acuerdo a nuestra experiencia implementando estas dos herramientas, hemos ide
 | | * Posibilidad de validar la aplicación en diferentes tamaños de pantalla | * Se queda atascado en algunas funcionalidades a la hora de probarlas |
 | | * Genera una tasa alta de eventos sobre la interfaz de usuario | * Para el desarrollador es muy dificil interpretar el resultado de el caso de prueba para darle solución |
 | | * Ejecución rapida | * El reporte generado no es muy amigable con el usuario final |
+| Ripper | * Esfuerzo humano mínimo requerido | * complejidad a la hora de simular la autenticación de la aplicación |
+| | * Posibilidad de probar Headless y No Headless| * aumenta el tiempo de ejecución cuando la profundidad incrementa |
+| | * Genera documentación efectiva como nodos de ejecución y mapa GUI de navegación| * |
+| | * Permite generar "Record and Replay" | * |
+| | * Posibilidad de validar la aplicación en diferentes tamaños de pantalla | * |

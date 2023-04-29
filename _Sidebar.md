@@ -1,4 +1,4 @@
-### Entrega semana 3
+## Entrega semana 3
 --------------------------------------------------------------------------------
-## Reporte uso monkey y ripper
+## Reporte ejecución monkey y ripper aplicación GHOST
 * [Descripción herramientas](Descripcion-herramientas)

@@ -13,4 +13,8 @@ smart-monkey-config.json
 monkey-config.json
 ![image](https://user-images.githubusercontent.com/123959005/235310246-d1fe4d32-3203-456a-baed-1fb65ea5709e.png)
 
-* 
+* Reemplazar las urls de prueba por la de nuestro aplicativo http://localhost:2368/ghost/#/signin y reemplazar la semilla indicada por una que pemrita hacer las pruebas de la manera indicada
+
+* Ejecutar la prueba usando el comando cypress run -C (monkey-config.json o smart-monkey-config.json)
+
+* Ver resultados 

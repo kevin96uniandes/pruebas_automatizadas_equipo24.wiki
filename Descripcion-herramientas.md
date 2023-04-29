@@ -8,3 +8,10 @@ Esta herramienta funciona con una librería muy popular en el mercado llamada **
 
 ### Caracteristicas
 
+| Caracteristica| Nombre | Version |
+| --- | --- | --- |
+| Libreria | Cypress | 4.2.0 |
+| Libreria | Faker | 4.1.0 |
+| Lenguaje | Javascript | - |
+| Lenguaje | Javascript | - |
+

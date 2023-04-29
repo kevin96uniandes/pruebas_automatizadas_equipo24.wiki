@@ -2,5 +2,6 @@
 ## Reporte ejecución monkey y ripper aplicación GHOST
 * [Descripción herramientas](Descripcion-herramientas)
 * [Configuración Ripper](Configuracion-herramientas)
+* [Configuración Monkey](Configuracion-herramientas)
 * [Resultado Ejecución Ripupper](Resultado-ejecución-Ripper)
 * [Resultado Ejecución Monkey](Resultado-Ejecución-Monkey)

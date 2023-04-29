@@ -1,1 +1,0 @@
-Resultado ejecución Ripupper

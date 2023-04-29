@@ -17,3 +17,8 @@ El Ripper ha detectado en su totalidad 147 nodos dentro de la aplicación GHOST 
 *  Integrations
 *  Labs
 
+| NODOS | TOTAL|
+| --- | --- |
+| Exitosos | 116 | 
+| Erróneos | 31 |
+| Total | 147 | 

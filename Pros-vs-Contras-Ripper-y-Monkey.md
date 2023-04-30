@@ -10,6 +10,6 @@ De acuerdo a nuestra experiencia implementando estas dos herramientas, hemos ide
 | | * Ejecución rapida | * Dado que el Monkey Testing no implica una planificación cuidadosa y detallada de las pruebas, puede ser difícil asegurar que se están probando todos los aspectos importantes del software y que se están detectando todos los errores. |
 | Ripper | * Esfuerzo humano mínimo requerido | * complejidad a la hora de simular la autenticación de la aplicación |
 | | * Posibilidad de probar Headless y No Headless| * aumenta el tiempo de ejecución cuando la profundidad incrementa |
-| | * Genera documentación efectiva como nodos de ejecución y mapa GUI de navegación| * Ripper tiene varios parámetros que deben ajustarse adecuadamente para obtener resultados precisos. Sin el ajuste adecuado de los parámetros, el modelo puede ser demasiado simple o demasiado complejo, lo que afecta la precisión. |
+| | * Genera documentación efectiva como nodos de ejecución y mapa GUI de navegación| * Tiene varios parámetros que deben ajustarse adecuadamente para obtener resultados precisos. Sin el ajuste adecuado de los parámetros, el modelo puede ser demasiado simple o demasiado complejo, lo que afecta la precisión. |
 | | * Permite generar "Record and Replay" |  |
 | | * Posibilidad de validar la aplicación en diferentes tamaños de pantalla |  |

@@ -11,5 +11,5 @@ De acuerdo a nuestra experiencia implementando estas dos herramientas, hemos ide
 | Ripper | * Esfuerzo humano mínimo requerido | * complejidad a la hora de simular la autenticación de la aplicación |
 | | * Posibilidad de probar Headless y No Headless| * aumenta el tiempo de ejecución cuando la profundidad incrementa |
 | | * Genera documentación efectiva como nodos de ejecución y mapa GUI de navegación| * Sin el ajuste adecuado de los parámetros, se ver[ia afectada el reporte final de la prueba. |
-| | * Permite generar "Record and Replay" |  |
-| | * Posibilidad de validar la aplicación en diferentes tamaños de pantalla |  |
+| | * Permite generar "Record and Replay" | * La curva de aprendizaje puede ser pronunciada por el uso de playwright |
+| | * Posibilidad de validar la aplicación en diferentes tamaños de pantalla | * Con el uso de playwright algunas funciones pueden ser más lentas que otras herramientas de automatización de pruebas. |

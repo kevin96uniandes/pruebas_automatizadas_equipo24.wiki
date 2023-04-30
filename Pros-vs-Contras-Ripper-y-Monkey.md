@@ -12,4 +12,4 @@ De acuerdo a nuestra experiencia implementando estas dos herramientas, hemos ide
 | | * Posibilidad de probar Headless y No Headless| * aumenta el tiempo de ejecución cuando la profundidad incrementa |
 | | * Genera documentación efectiva como nodos de ejecución y mapa GUI de navegación| * Sin el ajuste adecuado de los parámetros, podría verse afectado el reporte final de la prueba. |
 | | * Permite generar "Record and Replay" | * La curva de aprendizaje puede ser pronunciada por el uso de playwright |
-| | * Posibilidad de validar la aplicación en diferentes tamaños de pantalla | * Con el uso de playwright algunas funciones pueden ser más lentas que otras herramientas de automatización de pruebas. |
+| | * Crea una heurística del sistema, lo que le permite ser mas preciso | * Con el uso de playwright algunas funciones pueden ser más lentas que otras herramientas de automatización de pruebas. |

@@ -1,4 +1,3 @@
-# Pros vs Contras Ripper y Monkey
 
 De acuerdo a nuestra experiencia implementando estas dos herramientas, hemos identificado los siguientes PROS y CONTRAS de las dos herramientas en mención
 
